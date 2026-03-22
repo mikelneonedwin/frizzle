@@ -1,0 +1,20 @@
+{
+  "name": "frizzle",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "firebase": "^12.11.0",
+    "typescript": "^5",
+    "zod": "^4.3.6"
+  },
+  "peerDependencies": {
+    "firebase": "^12.11.0",
+    "zod": "^4.3.6"
+  },
+  "trustedDependencies": [
+    "@firebase/util",
+    "protobufjs"
+  ]
+}
