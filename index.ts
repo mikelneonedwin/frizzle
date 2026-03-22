@@ -25,4 +25,3 @@ export {
   type FrizzleSumAggregation,
 } from "./src/init";
 export * as schema from "./src/schema";
-export * from "./src/schema";

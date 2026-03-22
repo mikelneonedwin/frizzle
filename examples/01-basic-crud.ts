@@ -41,6 +41,5 @@ await users.upsert(inserted.id, {
 const user = await users.fetch(inserted.id);
 
 if (user) {
-  user.data.createdAt
-  console.log(user.id, user.path, user.data.profile.bio);
+  console.log(user.id, user.path, user.data.createdAt, user.data.profile.bio);
 }
